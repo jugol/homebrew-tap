@@ -1,6 +1,6 @@
 cask "melatonin" do
-  version "0.1.10"
-  sha256 "bcbe1f52b07b8c2d27d7a0e33b4886ba073b08c3a94d258232fc33b0702793f0"
+  version "0.1.11"
+  sha256 "3e34ca2c9e6aba45e105e0e4e5b7f25c5859ef2bdeed98da47b23dfb400a2d6a"
 
   url "https://github.com/jugol/Melatonin/releases/download/v#{version}/Melatonin.dmg"
   name "Melatonin"
